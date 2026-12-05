@@ -38,7 +38,53 @@
                 </div>
             </header>
             <section class="section-content" aria-label="Fuso Horário">
-
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-11">
+                            <h2 class="titulo2">Fuso Horário</h2>
+                            <form class="row row-cols-sm-auto g-2 border border-1 border-secondary-subtle p-2 rounded-1">
+                                <div class="card card-subtle theme-secondary shadow-sm mb-4 mx-auto">
+                                    <div class="card-header justify-content-between align-items-center">
+                                        <span class="text-secondary">Horário Oficial do Brasil</span>
+                                        <span class="badge bg-light text-primary">America/São Paulo</span>
+                                    </div>
+                                    <div class="card-body text-center py-4">
+                                        <div id="hora-brasil" class="display-5 text-secondary relogio-destaque">--:--:--</div>
+                                        <div id="data-brasil" class="text-muted fs-6 mt-2">Carregando data...</div>
+                                    </div>
+                                </div>
+                                <div class="input-group input-group-md  mt-0 mb-2 w-100">
+                                    <label class="input-group-text text-secondary" for="inputGroupSelectRegiao">Região/Cidade</label>
+                                    <select class="form-control text-secondary" id="inputGroupSelectRegiao">
+                                        <option selected>Escolha...</option>
+                                        <option value="1">São Paulo/Belo Horizonte (Brasil)</option>
+                                        <option value="2">Buenos Aires (Argentina)</option>
+                                        <option value="3">Cidade do México (México)</option>
+                                        <option value="4">Nova York (EUA)</option>
+                                        <option value="5">Vancouver (Canadá)</option>
+                                        <option value="6">Lisboa (Portugal)</option>
+                                        <option value="7">Londres (Reino Unido)</option>
+                                        <option value="8">Berlim (Alemanha)</option>
+                                        <option value="9">Viena (Áustria)</option>
+                                        <option value="10">Paris (França)</option>
+                                        <option value="11">Nova Deli (India)</option>
+                                        <option value="12">Tóquio (Japão)</option>
+                                        <option value="13">Sydney (Austrália)</option>
+                                        <option value="14">Pequim (China)</option>
+                                    </select>
+                                   <!-- <button class="btn btn-outline-secondary border-secondary-subtle input-group-btn" type="button">Selecionar</button>
+                                    <span class="input-group-text">Cidades</span>
+                                    <input type="text" class="form-control" aria-label="Esp." id="espessura">
+                                    <span class="input-group-text">mm</span>
+                                    -->
+                                </div>
+                                <div class="col-md-8 d-flex gap-2 mx-auto">
+                                    <button id="btn-adicionar" type="button" class="btn btn-outline-primary w-50">Selecionar</button>
+                                    <button id="btn-limpar" type="button" class="btn btn-outline-danger   w-50 ">Limpar</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
             </section>
             
         </main>
