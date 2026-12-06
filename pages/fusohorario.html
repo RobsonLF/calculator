@@ -49,13 +49,13 @@
                                         <span class="badge bg-light text-primary">America/São Paulo</span>
                                     </div>
                                     <div class="card-body text-center py-4">
-                                        <div id="hora-brasil" class="display-5 text-secondary relogio-destaque">--:--:--</div>
+                                        <div id="hora-brasil" class="display-3 text-secondary relogio-destaque">--:--:--</div>
                                         <div id="data-brasil" class="text-muted fs-6 mt-2">Carregando data...</div>
                                     </div>
                                 </div>
                                 <div class="input-group input-group-md  mt-0 mb-2 w-100">
-                                    <label class="input-group-text text-secondary" for="inputGroupSelectRegiao">Região/Cidade</label>
-                                    <select class="form-control text-secondary" id="inputGroupSelectRegiao">
+                                    <label class="input-group-text text-secondary" for="select-cidade">Região/Cidade</label>
+                                    <select id="select-cidade" class="form-select text-secondary" aria-label="Escolha uma cidade">
                                         <option selected>Escolha...</option>
                                         <option value="1">São Paulo/Belo Horizonte (Brasil)</option>
                                         <option value="2">Buenos Aires (Argentina)</option>
@@ -72,19 +72,21 @@
                                         <option value="13">Sydney (Austrália)</option>
                                         <option value="14">Pequim (China)</option>
                                     </select>
-                                   <!-- <button class="btn btn-outline-secondary border-secondary-subtle input-group-btn" type="button">Selecionar</button>
-                                    <span class="input-group-text">Cidades</span>
-                                    <input type="text" class="form-control" aria-label="Esp." id="espessura">
-                                    <span class="input-group-text">mm</span>
-                                    -->
                                 </div>
                                 <div class="col-md-8 d-flex gap-2 mx-auto">
-                                    <button id="btn-adicionar" type="button" class="btn btn-outline-primary w-50">Selecionar</button>
-                                    <button id="btn-limpar" type="button" class="btn btn-outline-danger   w-50 ">Limpar</button>
+                                    <button id="btn-adicionar" type="button" class="btn btn-outline-primary w-75">Selecionar</button>
+                                    <button id="btn-limpar" type="button" class="btn btn-outline-danger w-75 ">Limpar</button>
+                                </div>
+                                
+                                <div id="cards-container" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-2 w-100">
+                                    <!--Os cards serão inseridos aqui via js-->
+                                </div>
                             </form>
+                            <div id="aviso" class="text-danger small mt-2 d-none">Essa cidade já foi adicionada.</div>
                         </div>
                     </div>
                 </div>
+
             </section>
             
         </main>
