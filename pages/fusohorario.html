@@ -38,11 +38,60 @@
                 </div>
             </header>
             <section class="section-content" aria-label="Fuso Horário">
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-11">
+                            <h2 class="titulo2">Fuso Horário</h2>
+                            <form class="row row-cols-sm-auto g-2 border border-1 border-secondary-subtle p-2 rounded-1">
+                                <div class="card card-subtle theme-secondary shadow-sm mb-4 mx-auto">
+                                    <div class="card-header justify-content-between align-items-center">
+                                        <span class="text-secondary">Horário Oficial do Brasil</span>
+                                        <span class="badge bg-light text-primary">America/São Paulo</span>
+                                    </div>
+                                    <div class="card-body text-center py-4">
+                                        <div id="hora-brasil" class="display-3 text-secondary relogio-destaque">--:--:--</div>
+                                        <div id="data-brasil" class="text-muted fs-6 mt-2">Carregando data...</div>
+                                    </div>
+                                </div>
+                                <div class="input-group input-group-md  mt-0 mb-2 w-100">
+                                    <label class="input-group-text text-secondary" for="select-cidade">Região/Cidade</label>
+                                    <select id="select-cidade" class="form-select text-secondary" aria-label="Escolha uma cidade">
+                                        <option selected>Escolha...</option>
+                                        <option value="1">São Paulo/Belo Horizonte (Brasil)</option>
+                                        <option value="2">Buenos Aires (Argentina)</option>
+                                        <option value="3">Cidade do México (México)</option>
+                                        <option value="4">Nova York (EUA)</option>
+                                        <option value="5">Vancouver (Canadá)</option>
+                                        <option value="6">Lisboa (Portugal)</option>
+                                        <option value="7">Londres (Reino Unido)</option>
+                                        <option value="8">Berlim (Alemanha)</option>
+                                        <option value="9">Viena (Áustria)</option>
+                                        <option value="10">Paris (França)</option>
+                                        <option value="11">Nova Deli (India)</option>
+                                        <option value="12">Tóquio (Japão)</option>
+                                        <option value="13">Sydney (Austrália)</option>
+                                        <option value="14">Pequim (China)</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-8 d-flex gap-2 mx-auto">
+                                    <button id="btn-adicionar" type="button" class="btn btn-outline-primary w-75">Selecionar</button>
+                                    <button id="btn-limpar" type="button" class="btn btn-outline-danger w-75 ">Limpar</button>
+                                </div>
+                                
+                                <div id="cards-container" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-2 w-100">
+                                    <!--Os cards serão inseridos aqui via js-->
+                                </div>
+                            </form>
+                            <div id="aviso" class="text-danger small mt-2 d-none">Essa cidade já foi adicionada.</div>
+                        </div>
+                    </div>
+                </div>
 
             </section>
             
         </main>
     </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="../js/fusoH.js"></script>
 </body>
 </html>

@@ -137,8 +137,18 @@ body{
     padding:30px;
 }
 
-#tabelaDiam{
+#tabelaDiam, #tabelaTijolo{
     text-align: center;
+}
+.row-cols-sm-auto > .composicoes-resultados{
+    flex: 0 0 100%;
+    width: 100%;
+}
+.card{
+    padding: 0px;
+}
+.cards-grid > .card{
+    width: 15rem;
 }
 @media (max-width: 768px){
     .sidebar{
@@ -150,6 +160,4 @@ body{
         margin: 0 auto;
     }
 }
-
-
 
