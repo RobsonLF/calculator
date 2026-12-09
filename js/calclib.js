@@ -5,7 +5,7 @@ const btnLimparDadosTijolo = document.querySelector('#btnLimparTijolos');
 const btnCalcular = document.querySelector('#CalcularComposicao');
 const btnLimparCalculo = document.querySelector('#LimparComposicao');
 const inputCordaInterna = document.querySelector('#cordaInterna');
-
+const cardContainer = document.querySelector('#cardContainer')
 
 btnAddDadosFiada.addEventListener('click',AddDadosTabelaDiam);
 
@@ -16,6 +16,10 @@ inputCordaInterna.addEventListener('blur', function(){
     btnAddTijolo.focus();
 });
 btnCalcular.addEventListener('click',calcularComp);
+
+btnLimparCalculo.addEventListener("click", () => {
+    cardContainer.innerHTML = "";
+});
 
 //###############################################TABELA DE DIAMETROS##############################################
 function AddDadosTabelaDiam(){

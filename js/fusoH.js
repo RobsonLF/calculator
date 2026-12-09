@@ -85,7 +85,11 @@ btnAdicionar.addEventListener("click",() => {
     selectCidade.value = "";
 });
 
-
+btnLimpar.addEventListener("click", () => {
+    cidadesAtivas.clear();
+    cardsContainer.innerHTML = "";
+    aviso.classList.add("d-none");
+});
 function atualizarRelogios(){
     const agora = new Date();
     document.getElementById("hora-brasil").textContent = formatarHora(agora, "America/Sao_Paulo");
