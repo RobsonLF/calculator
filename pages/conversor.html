@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="icon" href="./img/flower1.svg" type="image/x-icon">
     <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/conversor.css">
     <!--Links-->
 </head>
 <!--Referência para o conversor de medidas-->
@@ -43,17 +44,123 @@
                         <div class="col-11">
                             <h2 class="titulo2">Conversão de Unidades</h2>
                             <form class="row row-cols-sm-auto g-2 border border-1 border-secondary-subtle p-2 rounded-1">
-                                <div id="cards-container" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-2 w-100"></div>
-                                    <div class="card card-subtle theme-secondary shadow-sm mb-4 mx-auto">
-                                        <div class="card-header justify-content-between align-items-center">
-                                            <span class="text-secondary">Dimensão</span>
-                                            <!--<span class="badge bg-light text-suc">Comprimento</span>-->
+                                <div id="cards-container" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-2 w-100">
+                                    <!--INICIO - Card 1-->
+                                    <div class="card card-subtle theme-secondary shadow-sm mb-2 mx-auto" id="cardDimensoes">
+                                        <div class="input-group mb-4">
+                                            <label class="input-group-text" for="inputDimensoes">Dimensões</label>
+                                            <select class="form-control" id="inputDimensoes">
+                                                <option selected>Selecione...</option>
+                                                <option value="1">Linear</option>
+                                                <option value="2">Área</option>
+                                                <option value="3">Volume</option>
+                                            </select>
                                         </div>
-                                        <div class="card-body text-center py-4">
-                                            <div id="hora-brasil" class="display-3 text-secondary relogio-destaque"></div>
-                                            <div id="data-brasil" class="text-muted fs-6 mt-2"></div>
+                                        <div class="input-group input-group-sm mb-3">
+                                            <span class="input-group-text" id="basic-addon1">De</span>
+                                            <input type="text" class="form-control" placeholder="123456" aria-label="Valor" aria-describedby="basic-addon1">
+                                            <select class="form-control" id="inputDimensoes">
+                                                <option selected>Selecione...</option>
+                                                <option value="1">Linear</option>
+                                                <option value="2">Área</option>
+                                                <option value="3">Volume</option>
+                                            </select>
+                                        </div>
+
+                                        <button type="button" class="btn btn-outline-secondary btn w-100 mb-3" aria-label="Inverter unidades">
+                                            <i class="bi bi-arrows-vertical" aria-hidden="true"></i>Inverter
+                                        </button>
+
+                                        <div class="input-group input-group-sm mb-5 ">
+                                            <span class="input-group-text" id="basic-addon1">De</span>
+                                            <input type="text" class="form-control" placeholder="123456" aria-label="Valor" aria-describedby="basic-addon1">
+                                            <select class="form-control" id="inputDimensoes">
+                                                <option selected>Selecione...</option>
+                                                <option value="1">Linear</option>
+                                                <option value="2">Área</option>
+                                                <option value="3">Volume</option>
+                                            </select>
                                         </div>
                                     </div>
+                                    <!--FIM - Card 1-->
+                                    
+                                    <!--INICIO - Card 2-->
+                                    <div class="card card-subtle theme-secondary shadow-sm mb-2 mx-auto">
+                                        <div class="input-group mb-3">
+                                            <label class="input-group-text" for="inputMecanica">Mecânica</label>
+                                            <select class="form-control" id="inputMecanica">
+                                                <option selected>Selecione...</option>
+                                                <option value="1">Massa</option>
+                                                <option value="2">Força</option>
+                                                <option value="3">Pressão</option>
+                                                <option value="4">Momento</option>
+                                                <option value="5">Energia</option>
+                                                <option value="6">Potência</option>
+                                                <option value="7">Velocidade</option>
+                                                <option value="8">Aceleração</option>
+                                                <option value="9">Densidade</option>
+                                                <option value="10">Inércia</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <!--FIM - Card 2-->
+                                    <!--INICIO - Card 3-->
+                                    <div class="card card-subtle theme-secondary shadow-sm mb-2 mx-auto">
+                                        <div class="input-group mb-3">
+                                            <label class="input-group-text" for="inputEletrica">Elétrica</label>
+                                            <select class="form-control" id="inputEletrica">
+                                                <option selected>Selecione...</option>
+                                                <option value="1">Corrente</option>
+                                                <option value="2">Tensão</option>
+                                                <option value="3">Resistência</option>
+                                                <option value="4">Capacitância</option>
+                                                <option value="5">Indutância</option>
+                                                <option value="6">Carga</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <!--FIM - Card 3-->
+                                    <!--INICIO - Card 4-->
+                                    <div class="card card-subtle theme-secondary shadow-sm mb-2 mx-auto">
+                                        <div class="input-group mb-3">
+                                            <label class="input-group-text" for="inputFluidos">Fluídos</label>
+                                            <select class="form-control" id="inputFluidos">
+                                                <option selected>Selecione...</option>
+                                                <option value="1">Vazão Volumétrica</option>
+                                                <option value="2">Vazão Mássiva</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <!--FIM - Card 4-->
+                                    <!--INICIO - Card 5-->
+                                    <div class="card card-subtle theme-secondary shadow-sm mb-2 mx-auto">
+                                        <div class="input-group mb-3">
+                                            <label class="input-group-text" for="inputDados">Dados</label>
+                                            <select class="form-control" id="inputDados">
+                                                <option selected>Selecione...</option>
+                                                <option value="1">Dados</option>
+                                                <option value="2">Velociade Transferência</option>
+                                                <option value="3">Binário</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <!--FIM - Card 5-->
+                                    <!--INICIO - Card 6-->
+                                    <div class="card card-subtle theme-secondary shadow-sm mb-2 mx-auto">
+                                        <div class="input-group mb-3">
+                                            <label class="input-group-text" for="inputOutros">Outros</label>
+                                            <select class="form-control" id="inputOutros">
+                                                <option selected>Selecione...</option>
+                                                <option value="1">Tempo</option>
+                                                <option value="2">Temperatura</option>
+                                                <option value="3">Combustível</option>
+                                                <option value="3">Ângulo</option>
+                                                <option value="3">Frequência</option>
+                                                <option value="3"></option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <!--FIM - Card 6-->
                                 </div>
                             </form>
                             <div id="aviso" class="text-danger small mt-2 d-none">Essa cidade já foi adicionada.</div>
