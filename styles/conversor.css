@@ -1,6 +1,6 @@
 .card{
-    max-width: 350px;
-    height: 300px;
+    max-width: 500px;
+    height: 400px;
 }
 #cards-container{
     margin-top: 0;
@@ -17,6 +17,7 @@
 #cardDimensoes .btn{
     border-color: var(--bs-border-color);
 }
+
 
 /*
     border-bottom-left-radius: 0;
