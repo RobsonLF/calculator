@@ -1,6 +1,6 @@
 .card{
-    max-width: 500px;
-    height: 400px;
+    width: 550px;
+    height: 350px;
 }
 #cards-container{
     margin-top: 0;
@@ -12,6 +12,10 @@
 #cardDimensoes .btn,
 .card{
     border-radius: 0;
+}
+
+.input-group > .form-control.conversion-amount{
+    width: 40%;
 }
 
 #cardDimensoes .btn{
