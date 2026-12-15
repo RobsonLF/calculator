@@ -1,8 +1,37 @@
 const cardDimension = document.querySelector('#dimensoes');
 const cbbDimension = cardDimension.querySelector('#cbbDimensoes');
-const a = cbbDimension.selectedIndex;
+const bttInverter = document.querySelector('#inverter');
 
+bttInverter.addEventListener('click', inverterUnidade);
 
+function inverterUnidade(){
+    const formSelectDe = document.querySelector("#inputUnidadeDe");
+    const formSelectPara = document.querySelector("#inputUnidadePara");
+    const txtFormDe = formSelectDe.selectedOptions[0]?.textContent;
+    const vlFormDe = formSelectDe.value
+    const txtFormPara = formSelectPara.selectedOptions[0]?.textContent;
+    const vlFormPara = formSelectPara.value
+    //PRECISO MELHOR ESSE VALIDAÇÃO
+    if (txtFormDe === 'Selecione...') {
+        formSelectDe.focus();
+        
+    };
+    if (txtFormPara === 'Selecione...') {
+        formSelectPara.focus();
+    }else{
+        formSelectDe.value = vlFormPara;
+        formSelectPara.value = vlFormDe;
+    };
+};
+/*
+    const textoUnidade = formSelectDe.selectedOptions[0]?.textContent;
+    const opcaoDestino = Array.from(formSelectPara.options)
+        .find(option => option.textContent === textoUnidade);
+
+    if (opcaoDestino && opcaoDestino.value) {
+        formSelectPara.value = opcaoDestino.value;
+    }
+*/
 cbbDimension.addEventListener('change',(eve) =>{
     const valueSelect = eve.currentTarget;
     switch (valueSelect.value){
@@ -22,8 +51,8 @@ function clearFields(){
     
 };
 function createLinearOption(){
-    const formSelectDe = document.querySelector("#inputUnidadeDe")
-    const formSelectPara = document.querySelector("#inputUnidadePara")
+    const formSelectDe = document.querySelector("#inputUnidadeDe");
+    const formSelectPara = document.querySelector("#inputUnidadePara");
     const unidadesMedida = [
         {valor: 'pm', texto: 'Picômetro(pm)'},
         {valor: 'nm', texto: 'Nanômetro(nm)'},
@@ -42,7 +71,7 @@ function createLinearOption(){
         {valor: 'ly', texto: 'Ano Luz'},
     ];
     for (const select of [formSelectDe, formSelectPara]){
-        select.replaceChildren(new Option('Selection...',''));
+        select.replaceChildren(new Option('Selecione...',''));
         for (const unidade of unidadesMedida){
             const optionTag = document.createElement('option');
             optionTag.value = unidade.valor;
