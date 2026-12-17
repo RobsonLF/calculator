@@ -21,8 +21,17 @@
 #cardDimensoes .btn{
     border-color: var(--bs-border-color);
 }
-
-
+#footer{
+    background-color: #438494;
+    padding: 0;
+    border-radius: 0;
+    height: 72px;
+}
+#copy-icon{
+    height: 50px;
+    width: 50px;
+    color: white;
+}
 /*
     border-bottom-left-radius: 0;
     border-bottom-right-radius: 0;
